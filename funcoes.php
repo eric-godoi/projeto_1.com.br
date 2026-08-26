@@ -8,7 +8,6 @@
             exit;
         } else {
             echo "Usuário ou senha incorretos, tente novamente.";
-            header("Location: login.php?msg=erro");
         }
     }
 ?>
